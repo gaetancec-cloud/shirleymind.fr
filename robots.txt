@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /choix-poulpe.html
+Sitemap: https://shirleymind.com/sitemap.xml
