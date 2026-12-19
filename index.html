@@ -229,11 +229,11 @@
       <h2>Parlons de votre cas.</h2>
       <p class="lead doux">Dites-nous qui vous êtes et ce qui vous prend du temps. On vous répond avec une proposition, pas avec une plaquette.</p>
       <div class="coord">
-        <div><b>Gaëtan, le concepteur</b>07 89 24 78 22 · gaetancec@gmail.com</div>
+        <div><b>Gaëtan, le concepteur</b>07 89 24 78 22 · contact@shirleymind.com</div>
         <div><b>La ligne de Shirley</b>+33 6 95 79 14 74 (WhatsApp)</div>
       </div>
     </div>
-    <form id="form-contact" action="mailto:gaetancec@gmail.com">
+    <form id="form-contact" action="mailto:contact@shirleymind.com">
       <div class="ligne2">
         <label for="nom">Votre nom<input id="nom" name="nom" autocomplete="name" required></label>
         <label for="profil">Vous êtes<select id="profil" name="profil"><option>Une entreprise du bâtiment</option><option>Un auto-entrepreneur</option><option>Un particulier</option></select></label>
@@ -354,7 +354,7 @@
     e.preventDefault();
     const f=e.target, v=n=>f.elements[n].value.trim();
     const corps='Nom : '+v('nom')+'\nJe suis : '+v('profil')+'\nMétier : '+v('metier')+'\nMe joindre : '+v('joindre')+'\n\n'+v('message');
-    location.href='mailto:gaetancec@gmail.com?subject='+encodeURIComponent('Shirley : demande de '+v('nom'))+'&body='+encodeURIComponent(corps);
+    location.href='mailto:contact@shirleymind.com?subject='+encodeURIComponent('Shirley : demande de '+v('nom'))+'&body='+encodeURIComponent(corps);
     document.getElementById('merci').style.display='block';
   });
 }
