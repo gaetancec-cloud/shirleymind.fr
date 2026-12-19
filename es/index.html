@@ -135,8 +135,8 @@
     <span class="sous perso">Para particulares y autónomos: alquilar un tentáculo</span>
     <div class="deux">
       <div>
-        <h2>Una Shirley que le conoce, en lugar de un asistente que le olvida.</h2>
-        <p class="lead">Un asistente clásico empieza de cero con cada pregunta. Su tentáculo recuerda sus expedientes, a sus allegados, lo que le pidió la semana pasada. Le escribe por Telegram, como a una persona.</p>
+        <h2>No es un ChatGPT más: una asistente que se ocupa de usted.</h2>
+        <p class="lead">ChatGPT y Claude responden muy bien, cuando uno se acuerda de preguntarles. Shirley le sigue: le recuerda lo que vence, guarda sus papeles en su propio espacio y le responde por Telegram, como una persona. Ya atiende cada día a una familia entera: cartas, trámites, salud, viajes.</p>
       </div>
       <div class="grille" id="capacites" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))"></div>
     </div>
@@ -274,10 +274,12 @@
   document.getElementById('metiers').innerHTML=metiers.map(([t,s,d])=>`<div class="carte metier"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg><div><b>${t}</b><span>${s}</span></div></div>`).join('');
 
   const capacites=[
-    ["Recuerda","Sus expedientes, sus allegados, lo que le ha confiado."],
-    ["Busca y verifica","En internet, con sus fuentes, sin responder al azar."],
-    ["Redacta","Cartas y documentos, entregados en PDF."],
-    ["Lee sus papeles","Fotos, facturas, contratos: leídos y archivados en su expediente."]
+    ["Ella vuelve a usted","Seguro, impuestos, facturas, citas: le avisa a 30, 15, 5 y 1 día. Un asunto sin respuesta, lo reclama."],
+    ["Nada que aprender","Está en Telegram, como un contacto. Un mensaje, una nota de voz, la foto de una carta: ella se ocupa."],
+    ["Sus papeles, en su casa","Todo lo que produce queda guardado y clasificado en su propio Google Drive."],
+    ["Ella recuerda","Sus expedientes, sus allegados, lo que le ha confiado, de un mes a otro."],
+    ["Busca, redacta, lee","Búsquedas con sus fuentes, cartas en PDF, lectura de sus facturas y contratos."],
+    ["Una persona detrás","Configurada para usted al empezar, y alguien a quien llamar si algo no va bien (en francés)."]
   ];
   document.getElementById('capacites').innerHTML=capacites.map(([t,s])=>`<div class="carte"><h3>${t}</h3><p class="doux">${s}</p></div>`).join('');
 

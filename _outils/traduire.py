@@ -145,12 +145,6 @@ T = [
   "<h3>Cada uno su espacio</h3><p class=\"doux\">Ningún otro abonado tiene acceso a su tentáculo.</p>"),
  # --- particuliers
  ("Vision particuliers et auto-entrepreneurs : louer une tentacule", "For individuals and sole traders: rent a tentacle", "Para particulares y autónomos: alquilar un tentáculo"),
- ("<h2>Une Shirley qui vous connaît, à la place d'un assistant qui vous oublie.</h2>",
-  "<h2>A Shirley who knows you, instead of an assistant who forgets you.</h2>",
-  "<h2>Una Shirley que le conoce, en lugar de un asistente que le olvida.</h2>"),
- ("Un assistant classique repart de zéro à chaque question. Votre tentacule se souvient de vos dossiers, de vos proches, de ce que vous lui avez demandé la semaine dernière. Vous lui écrivez sur Telegram, comme à quelqu'un.",
-  "A typical assistant starts from scratch with every question. Your tentacle remembers your files, your family, what you asked her last week. You write to her on Telegram, like you would to a person.",
-  "Un asistente clásico empieza de cero con cada pregunta. Su tentáculo recuerda sus expedientes, a sus allegados, lo que le pidió la semana pasada. Le escribe por Telegram, como a una persona."),
  ("<b>Tarifs du 19/12.</b> Ils s'appliqueront à l'ouverture du paiement en ligne.",
   "<b>Prices as of 19 December.</b> They will apply once online payment opens.",
   "<b>Tarifas del 19/12.</b> Se aplicarán cuando se abra el pago en línea."),
@@ -217,10 +211,6 @@ T = [
  ('["Maçonnerie et gros œuvre","Métrés, devis, suivi de chantier."', '["Masonry and structural work","Quantity surveys, quotes, site follow-up."', '["Albañilería y obra gruesa","Mediciones, presupuestos, seguimiento de obra."'),
  ('["Votre métier","On règle Shirley sur ce que vous faites."', '["Your trade","We tune Shirley to what you do."', '["Su oficio","Ajustamos Shirley a lo que usted hace."'),
  # capacités
- ('["Elle se souvient","Vos dossiers, vos proches, ce que vous lui avez confié."]', '["She remembers","Your files, your family, what you\'ve told her."]', '["Recuerda","Sus expedientes, sus allegados, lo que le ha confiado."]'),
- ('["Elle cherche et vérifie","En ligne, avec ses sources, sans répondre au hasard."]', '["She searches and checks","Online, with her sources, never answering at random."]', '["Busca y verifica","En internet, con sus fuentes, sin responder al azar."]'),
- ('["Elle rédige","Courriers et documents, rendus en PDF."]', '["She writes","Letters and documents, delivered as PDFs."]', '["Redacta","Cartas y documentos, entregados en PDF."]'),
- ('["Elle lit vos papiers","Photos, factures, contrats : lus et rangés dans votre dossier."]', '["She reads your paperwork","Photos, invoices, contracts: read and filed in your folder."]', '["Lee sus papeles","Fotos, facturas, contratos: leídos y archivados en su expediente."]'),
  # poulpe (schéma)
  ('[470,30,"Une PME du BTP"],[470,135,"Un électricien"],[470,240,"Un élagueur"]', '[470,30,"A building SME"],[470,135,"An electrician"],[470,240,"A tree surgeon"]', '[470,30,"Una pyme de obras"],[470,135,"Un electricista"],[470,240,"Un podador"]'),
  ('[470,345,"Une famille"],[250,440,"Vous",1]', '[470,345,"A family"],[250,440,"You",1]', '[470,345,"Una familia"],[250,440,"Usted",1]'),
@@ -291,6 +281,19 @@ T = [
  ('<th scope="row">Devis et factures à votre nom, numérotés (Dolibarr réglé sur votre entreprise)</th>', '<th scope="row">Quotes and invoices in your name, numbered (Dolibarr set up for your business)</th>', '<th scope="row">Presupuestos y facturas a su nombre, numerados (Dolibarr configurado para su empresa)</th>'),
  ('<td class="mr">avec la mise en route</td>', '<td class="mr">with onboarding</td>', '<td class="mr">con la puesta en marcha</td>'),
  ('<th scope="row">Relances : devis sans réponse, échéances, factures à payer</th>', '<th scope="row">Reminders: unanswered quotes, deadlines, invoices to be paid</th>', '<th scope="row">Recordatorios: presupuestos sin respuesta, vencimientos, facturas por cobrar</th>'),
+ # particuliers, réécrit le 19/12 au soir
+ ("<h2>Pas un ChatGPT de plus : une assistante qui s'occupe de vous.</h2>",
+  '<h2>Not another ChatGPT: an assistant who looks after you.</h2>',
+  '<h2>No es un ChatGPT más: una asistente que se ocupa de usted.</h2>'),
+ ('ChatGPT et Claude répondent très bien, quand on pense à leur demander. Shirley, elle, vous suit : elle vous rappelle ce qui arrive à échéance, range vos papiers chez vous et vous répond sur Telegram, comme une personne. Elle sert déjà chaque jour une famille entière : courriers, démarches, santé, voyages.',
+  'ChatGPT and Claude answer very well, when you remember to ask them. Shirley follows up: she reminds you of what is coming due, files your papers in your own space and answers you on Telegram, like a person. She already serves a whole family every day: letters, paperwork, health, travel.',
+  'ChatGPT y Claude responden muy bien, cuando uno se acuerda de preguntarles. Shirley le sigue: le recuerda lo que vence, guarda sus papeles en su propio espacio y le responde por Telegram, como una persona. Ya atiende cada día a una familia entera: cartas, trámites, salud, viajes.'),
+ ('["Elle revient vers vous","Assurance, impôts, facture, rendez-vous : prévenu à 30, 15, 5 et 1 jour. Un dossier sans réponse, elle le relance."]', '["She comes back to you","Insurance, taxes, bills, appointments: you are told 30, 15, 5 and 1 day ahead. A matter left unanswered, she follows it up."]', '["Ella vuelve a usted","Seguro, impuestos, facturas, citas: le avisa a 30, 15, 5 y 1 día. Un asunto sin respuesta, lo reclama."]'),
+ ('["Rien à apprendre","Elle est dans Telegram, comme un contact. Un message, un vocal, la photo d\'un courrier : elle s\'en occupe."]', '["Nothing to learn","She is in Telegram, like a contact. A message, a voice note, a photo of a letter: she takes care of it."]', '["Nada que aprender","Está en Telegram, como un contacto. Un mensaje, una nota de voz, la foto de una carta: ella se ocupa."]'),
+ ('["Vos papiers chez vous","Tout ce qu\'elle produit est rangé et classé dans votre propre Google Drive."]', '["Your papers stay with you","Everything she produces is filed and sorted in your own Google Drive."]', '["Sus papeles, en su casa","Todo lo que produce queda guardado y clasificado en su propio Google Drive."]'),
+ ('["Elle se souvient","Vos dossiers, vos proches, ce que vous lui avez confié, d\'un mois sur l\'autre."]', '["She remembers","Your files, your family, what you have told her, from one month to the next."]', '["Ella recuerda","Sus expedientes, sus allegados, lo que le ha confiado, de un mes a otro."]'),
+ ('["Elle cherche, rédige, lit","Recherches avec leurs sources, courriers en PDF, lecture de vos factures et contrats."]', '["She searches, writes, reads","Research with its sources, letters as PDFs, reading your bills and contracts."]', '["Busca, redacta, lee","Búsquedas con sus fuentes, cartas en PDF, lectura de sus facturas y contratos."]'),
+ ('["Une personne derrière","Réglée pour vous à l\'ouverture, et quelqu\'un à appeler, en français, si ça ne va pas."]', '["A person behind her","Set up for you at the start, and someone to call if something is wrong (in French)."]', '["Una persona detrás","Configurada para usted al empezar, y alguien a quien llamar si algo no va bien (en francés)."]'),
 ]
 
 LANGUES = {

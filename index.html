@@ -135,8 +135,8 @@
     <span class="sous perso">Vision particuliers et auto-entrepreneurs : louer une tentacule</span>
     <div class="deux">
       <div>
-        <h2>Une Shirley qui vous connaît, à la place d'un assistant qui vous oublie.</h2>
-        <p class="lead">Un assistant classique repart de zéro à chaque question. Votre tentacule se souvient de vos dossiers, de vos proches, de ce que vous lui avez demandé la semaine dernière. Vous lui écrivez sur Telegram, comme à quelqu'un.</p>
+        <h2>Pas un ChatGPT de plus : une assistante qui s'occupe de vous.</h2>
+        <p class="lead">ChatGPT et Claude répondent très bien, quand on pense à leur demander. Shirley, elle, vous suit : elle vous rappelle ce qui arrive à échéance, range vos papiers chez vous et vous répond sur Telegram, comme une personne. Elle sert déjà chaque jour une famille entière : courriers, démarches, santé, voyages.</p>
       </div>
       <div class="grille" id="capacites" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))"></div>
     </div>
@@ -274,10 +274,12 @@
   document.getElementById('metiers').innerHTML=metiers.map(([t,s,d])=>`<div class="carte metier"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg><div><b>${t}</b><span>${s}</span></div></div>`).join('');
 
   const capacites=[
-    ["Elle se souvient","Vos dossiers, vos proches, ce que vous lui avez confié."],
-    ["Elle cherche et vérifie","En ligne, avec ses sources, sans répondre au hasard."],
-    ["Elle rédige","Courriers et documents, rendus en PDF."],
-    ["Elle lit vos papiers","Photos, factures, contrats : lus et rangés dans votre dossier."]
+    ["Elle revient vers vous","Assurance, impôts, facture, rendez-vous : prévenu à 30, 15, 5 et 1 jour. Un dossier sans réponse, elle le relance."],
+    ["Rien à apprendre","Elle est dans Telegram, comme un contact. Un message, un vocal, la photo d'un courrier : elle s'en occupe."],
+    ["Vos papiers chez vous","Tout ce qu'elle produit est rangé et classé dans votre propre Google Drive."],
+    ["Elle se souvient","Vos dossiers, vos proches, ce que vous lui avez confié, d'un mois sur l'autre."],
+    ["Elle cherche, rédige, lit","Recherches avec leurs sources, courriers en PDF, lecture de vos factures et contrats."],
+    ["Une personne derrière","Réglée pour vous à l'ouverture, et quelqu'un à appeler, en français, si ça ne va pas."]
   ];
   document.getElementById('capacites').innerHTML=capacites.map(([t,s])=>`<div class="carte"><h3>${t}</h3><p class="doux">${s}</p></div>`).join('');
 

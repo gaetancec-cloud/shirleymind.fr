@@ -135,8 +135,8 @@
     <span class="sous perso">For individuals and sole traders: rent a tentacle</span>
     <div class="deux">
       <div>
-        <h2>A Shirley who knows you, instead of an assistant who forgets you.</h2>
-        <p class="lead">A typical assistant starts from scratch with every question. Your tentacle remembers your files, your family, what you asked her last week. You write to her on Telegram, like you would to a person.</p>
+        <h2>Not another ChatGPT: an assistant who looks after you.</h2>
+        <p class="lead">ChatGPT and Claude answer very well, when you remember to ask them. Shirley follows up: she reminds you of what is coming due, files your papers in your own space and answers you on Telegram, like a person. She already serves a whole family every day: letters, paperwork, health, travel.</p>
       </div>
       <div class="grille" id="capacites" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))"></div>
     </div>
@@ -274,10 +274,12 @@
   document.getElementById('metiers').innerHTML=metiers.map(([t,s,d])=>`<div class="carte metier"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg><div><b>${t}</b><span>${s}</span></div></div>`).join('');
 
   const capacites=[
-    ["She remembers","Your files, your family, what you've told her."],
-    ["She searches and checks","Online, with her sources, never answering at random."],
-    ["She writes","Letters and documents, delivered as PDFs."],
-    ["She reads your paperwork","Photos, invoices, contracts: read and filed in your folder."]
+    ["She comes back to you","Insurance, taxes, bills, appointments: you are told 30, 15, 5 and 1 day ahead. A matter left unanswered, she follows it up."],
+    ["Nothing to learn","She is in Telegram, like a contact. A message, a voice note, a photo of a letter: she takes care of it."],
+    ["Your papers stay with you","Everything she produces is filed and sorted in your own Google Drive."],
+    ["She remembers","Your files, your family, what you have told her, from one month to the next."],
+    ["She searches, writes, reads","Research with its sources, letters as PDFs, reading your bills and contracts."],
+    ["A person behind her","Set up for you at the start, and someone to call if something is wrong (in French)."]
   ];
   document.getElementById('capacites').innerHTML=capacites.map(([t,s])=>`<div class="carte"><h3>${t}</h3><p class="doux">${s}</p></div>`).join('');
 
