@@ -20,9 +20,6 @@ T = [
   'content="Shirley se encarga de la oficina de las empresas de construcción: presupuestos, facturas, correos, expedientes de ayudas. O alquile su propio tentáculo, solo para usted."'),
  ('href="style.css?', 'href="../style.css?', 'href="../style.css?'),
  # --- bandeau, en-tête
- ("Site en préparation : les tarifs sont provisoires jusqu'à l'ouverture.",
-  "Site under construction: prices are provisional until launch.",
-  "Sitio en preparación: las tarifas son provisionales hasta la apertura."),
  ('aria-label="Shirley, accueil"', 'aria-label="Shirley, home"', 'aria-label="Shirley, inicio"'),
  ('aria-label="Label Adhérent Cowork Lab : voir Cowork Lab"', 'aria-label="Cowork Lab member label: visit Cowork Lab"', 'aria-label="Sello Miembro de Cowork Lab: ver Cowork Lab"'),
  ('src="img/', 'src="../img/', 'src="../img/'),
@@ -140,9 +137,6 @@ T = [
   "<h3>Everyone has their own space</h3><p class=\"doux\">No other subscriber can access your tentacle.</p>",
   "<h3>Cada uno su espacio</h3><p class=\"doux\">Ningún otro abonado tiene acceso a su tentáculo.</p>"),
  # --- particuliers
- ("<b>Tarifs du 19/12.</b> Ils s'appliqueront à l'ouverture du paiement en ligne.",
-  "<b>Prices as of 19 December.</b> They will apply once online payment opens.",
-  "<b>Tarifas del 19/12.</b> Se aplicarán cuando se abra el pago en línea."),
  ('>Les Masters</h3>', '>The Masters</h3>', '>Los Masters</h3>'),
  ('alt="Portrait de Sybile, la Master du droit"', 'alt="Portrait of Sybile, the law Master"', 'alt="Retrato de Sybile, la Master del derecho"'),
  ("<p>Le droit : contrats, garanties, assurances, litiges, démarches. Elle répond quand vous lui demandez, sans vous noyer d'articles.</p>",
@@ -244,7 +238,7 @@ T = [
  ('<li><b>Vous recevez votre lien Telegram</b><span>Un lien personnel ouvre votre conversation avec Shirley. Vous lui écrivez, vous lui envoyez une photo ou un document, comme à quelqu\'un.</span></li>', '<li><b>You receive your Telegram link</b><span>A personal link opens your conversation with Shirley. You write to her, send her a photo or a document, like you would to a person.</span></li>', '<li><b>Recibe su enlace de Telegram</b><span>Un enlace personal abre su conversación con Shirley. Le escribe, le envía una foto o un documento, como a una persona.</span></li>'),
  ('<li><b>Pour les auto-entrepreneurs et les professionnels : la mise en route</b><span>On étudie votre activité, on règle votre Dolibarr sur votre entreprise (votre en-tête, vos ouvrages, vos prix, vos modèles de devis et de factures), on règle vos Masters sur votre métier et on essaie Shirley sur vos vraies demandes avant de vous l\'ouvrir. Ensuite, vous lui dites le chantier : elle prépare le devis, le transforme en facture, et vous rappelle ce qui reste à payer.</span></li>', '<li><b>For sole traders and professionals: onboarding</b><span>We study your activity, set up your Dolibarr for your business (your letterhead, your works, your prices, your quote and invoice templates), tune your Masters to your trade and test Shirley on your real requests before opening her to you. Then you tell her about the job: she prepares the quote, turns it into an invoice, and reminds you of what is still unpaid.</span></li>', '<li><b>Para autónomos y profesionales: la puesta en marcha</b><span>Estudiamos su actividad, configuramos su Dolibarr para su empresa (su membrete, sus obras, sus precios, sus modelos de presupuesto y factura), ajustamos sus Masters a su oficio y probamos a Shirley con sus solicitudes reales antes de abrírsela. Después, usted le cuenta la obra: ella prepara el presupuesto, lo convierte en factura y le recuerda lo que queda por cobrar.</span></li>'),
  # pied
- ('<p><a href="conditions.html">Conditions d\'abonnement</a></p><p><a href="conditions.html#resilier">Résilier mon abonnement</a></p>', '<p><a href="../conditions.html" hreflang="fr">Subscription terms (in French)</a></p><p><a href="../conditions.html#resilier" hreflang="fr">Cancel my subscription</a></p>', '<p><a href="../conditions.html" hreflang="fr">Condiciones de suscripción (en francés)</a></p><p><a href="../conditions.html#resilier" hreflang="fr">Cancelar mi suscripción</a></p>'),
+ ('<p><a href="conditions.html">Conditions d\'abonnement</a></p><p><a href="https://billing.stripe.com/p/login/4gM9ASdlceV165Z8zx5c400">Résilier mon abonnement</a></p>', '<p><a href="../conditions.html" hreflang="fr">Subscription terms (in French)</a></p><p><a href="https://billing.stripe.com/p/login/4gM9ASdlceV165Z8zx5c400">Cancel my subscription</a></p>', '<p><a href="../conditions.html" hreflang="fr">Condiciones de suscripción (en francés)</a></p><p><a href="https://billing.stripe.com/p/login/4gM9ASdlceV165Z8zx5c400">Cancelar mi suscripción</a></p>'),
  # calcul (JS)
  ("l.slice(0,-1).join(', ')+' et '+l[l.length-1]", "l.slice(0,-1).join(', ')+' and '+l[l.length-1]", "l.slice(0,-1).join(', ')+' y '+l[l.length-1]"),
  ("'Je demande que Shirley commence tout de suite, avant la fin des 14 jours. Si je me rétracte, je paierai la part déjà fournie'+(mise?', et je reconnais perdre mon droit de rétractation une fois la mise en route entièrement faite.':'.')", "'I ask Shirley to start straight away, before the 14 days are over. If I withdraw, I will pay for the part already provided'+(mise?', and I acknowledge that I lose my right of withdrawal once the onboarding is fully completed.':'.')", "'Pido que Shirley empiece enseguida, antes de que terminen los 14 días. Si desisto, pagaré la parte ya prestada'+(mise?', y reconozco que pierdo mi derecho de desistimiento una vez completada la puesta en marcha.':'.')"),
