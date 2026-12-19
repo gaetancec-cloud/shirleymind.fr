@@ -241,3 +241,4 @@ footer .in{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-betwe
 .case.accord a{color:var(--orange)}
 .calcul-total .paiement{margin:6px 0 0;font-size:14px}
 .btn.inactif{opacity:.45;cursor:not-allowed}
+.compare td.mr{color:var(--orange);font-weight:600;font-size:13px}
