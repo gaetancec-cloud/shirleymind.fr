@@ -9,7 +9,7 @@
 <meta name="description" content="Shirley se encarga de la oficina de las empresas de construcción: presupuestos, facturas, correos, expedientes de ayudas. O alquile su propio tentáculo, solo para usted.">
 
 
-<link rel="stylesheet" href="../style.css?v=4">
+<link rel="stylesheet" href="../style.css?v=6">
 <link rel="alternate" hreflang="fr" href="https://shirleymind.com/">
 <link rel="alternate" hreflang="en" href="https://shirleymind.com/en/">
 <link rel="alternate" hreflang="es" href="https://shirleymind.com/es/">
@@ -44,7 +44,7 @@
       <p class="lead">Shirley se encarga de la oficina: presupuestos, facturas, correos, expedientes de ayudas. Nació dentro de una empresa de construcción, en obras reales. Y para un particular, es una asistente que le conoce y le acompaña, solo a usted.</p>
       <div class="portes">
         <a class="porte pro" href="#entreprises"><small>Empresas de construcción</small><b>Instalar Shirley en mi empresa</b><span>Su propia Shirley, ajustada a su oficio y a sus precios.</span></a>
-        <a class="porte perso" href="#particuliers"><small>Particulares y autónomos</small><b>Alquilar mi tentáculo</b><span>Una Shirley solo para usted, de 59 a 179 € al mes.</span></a>
+        <a class="porte perso" href="#particuliers"><small>Particulares y autónomos</small><b>Alquilar mi tentáculo</b><span>Una Shirley solo para usted, de 59 a 219 € al mes.</span></a>
       </div>
     </div>
     <div class="portrait"><canvas class="courant" aria-hidden="true"></canvas><img src="../img/shirley-portrait.jpg" alt="Retrato de Shirley: un rostro hecho de una red de puntos luminosos azules y naranjas, sobre un fondo de noche"></div>
@@ -141,20 +141,77 @@
       <div class="grille" id="capacites" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))"></div>
     </div>
 
-    <h2 id="tarifs" style="margin-top:64px">Tres fórmulas</h2>
+    <h2 id="tarifs" style="margin-top:64px">Compare, marque, vea su precio</h2>
     <div class="provisoire"><b>Tarifas provisionales.</b> Propuesta del 09/12, calculada sobre los costes medidos, pendiente de validar.</div>
-    <div class="formules" id="formules"></div>
-    <p class="doux" style="margin-top:18px"><b class="bl">Puesta en marcha para autónomos: 290 €, una sola vez.</b> Estudio de su actividad, Masters ajustados a su oficio, prueba con sus solicitudes reales antes de la apertura. Precios netos, IVA no aplicable (art. 293 B del código tributario francés).</p>
+    <div class="compare-cadre">
+      <table class="compare">
+        <caption class="sr">Comparación de las fórmulas</caption>
+        <thead><tr><th scope="col"><span class="sr">Qué incluye</span></th><th scope="col" data-f="0">Tentáculo<small>59 € al mes</small></th><th scope="col" data-f="1">Tentáculo +<small>139 € al mes</small></th><th scope="col" data-f="2">Tentáculo ++<small>179 € al mes</small></th><th scope="col" data-f="3">Tentáculo +++<small>219 € al mes</small></th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Una Shirley que le recuerda</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+          <tr><th scope="row">Búsquedas verificadas, cartas, documentos en PDF</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+          <tr><th scope="row">Lectura de sus papeles: fotos, facturas, contratos</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+          <tr><th scope="row">Sus archivos guardados en su propio Google Drive</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+          <tr><th scope="row">Por Telegram, como a una persona</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+          <tr><th scope="row">Intercambios incluidos cada mes</th><td>60</td><td>60</td><td>60</td><td>60</td></tr>
+          <tr><th scope="row">Masters</th><td class="non">ninguno</td><td>1 a elegir</td><td>2 a elegir</td><td>los 3</td></tr>
+          <tr><th scope="row">Sin permanencia, cancelable cada mes</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="calcul" id="calcul">
+      <div class="calcul-choix">
+        <h3>Componga su Shirley</h3>
+        <p class="doux">Shirley está incluida. Marque los Masters que le servirán.</p>
+        <label class="case"><input type="checkbox" name="master" value="Ricardo"><span><b>Ricardo, la construcción</b>Técnicas, dimensionado, precios, presupuestos.</span></label>
+        <label class="case"><input type="checkbox" name="master" value="Sybile"><span><b>Sybile, el derecho</b>Contratos, garantías, seguros, litigios, trámites.</span></label>
+        <label class="case"><input type="checkbox" name="master" value="Ilona"><span><b>Ilona, la comunicación</b>Publicaciones, visuales, calendario de publicación, redes.</span></label>
+        <label class="case autre"><input type="checkbox" id="mise-en-route"><span><b>Soy autónomo: puesta en marcha para mi oficio</b>290 €, una sola vez. Estudio de su actividad, Masters ajustados a su oficio, prueba con sus solicitudes reales.</span></label>
+      </div>
+      <div class="calcul-total">
+        <small>Su fórmula</small>
+        <b id="calcul-nom" aria-live="polite">Tentáculo</b>
+        <div class="prix"><span id="calcul-prix">59</span> €<small> al mes</small></div>
+        <p class="doux" id="calcul-detail">Shirley sola, con la memoria de su expediente.</p>
+        <p class="doux" id="calcul-premier"></p>
+        <p class="doux paiement">Pago con tarjeta bancaria, en la página segura de Stripe.</p>
+        <label class="case accord"><input type="checkbox" id="calcul-accord"><span id="calcul-accord-texte">Pido que Shirley empiece enseguida, antes de que terminen los 14 días. Si desisto, pagaré la parte ya prestada.</span></label>
+        <label class="case accord"><input type="checkbox" id="calcul-cgv"><span>He leído las <a href="../conditions.html" target="_blank" hreflang="fr">condiciones de suscripción</a> (en francés).</span></label>
+        <a class="btn perso" id="calcul-btn" href="#contact" aria-disabled="true">Suscribirme, con obligación de pago</a>
+        <p class="note" id="calcul-note">El pago en línea se abre en el lanzamiento. Hasta entonces, el botón prepara su solicitud.</p>
+      </div>
+    </div>
+    <p class="doux" style="margin-top:18px">Precios netos, IVA no aplicable (art. 293 B del código tributario francés). Sin suplemento: pasados 60 intercambios, Shirley le avisa y retoma el mes siguiente.</p>
 
     <h3 style="margin-top:48px">Los Masters</h3>
     <div class="masters">
       <div class="master"><img src="../img/sybile.jpg" alt="Retrato de Sybile, la Master del derecho"><div><h3>Sybile</h3><p>El derecho: contratos, garantías, seguros, litigios, trámites. Responde cuando usted se lo pide, sin ahogarle en artículos.</p></div></div>
       <div class="master"><img src="../img/ricardo.jpg" alt="Retrato de Ricardo, el Master de la construcción"><div><h3>Ricardo</h3><p>La construcción: técnicas, dimensionado, precios, presupuestos. La experiencia de obra a un mensaje de distancia.</p></div></div>
+      <div class="master sans-photo"><span class="monogramme" aria-hidden="true">I</span><div><h3>Ilona</h3><p>La comunicación: publicaciones, visuales, calendario de publicación. Su actividad mostrada con un tono humano, no con frases de máquina.</p></div></div>
     </div>
   </div>
 </section>
 
-<section class="band alt">
+<section class="band alt" id="branchement">
+  <div class="in">
+    <span class="sous perso">Cómo se hace</span>
+    <h2>De la suscripción a su primer mensaje.</h2>
+    <ol class="branche">
+      <li><b>Elige y paga en línea</b><span>Con tarjeta, en la página segura de Stripe. El cobro se renueva cada mes; lo deja cuando quiera.</span></li>
+      <li><b>Conecta su Google Drive</b><span>Autoriza a Shirley en su cuenta de Google. Solo ve la carpeta «Shirley» que crea allí, no el resto de su Drive. Todo lo que produce para usted se guarda ahí: informes, cartas, PDF, fichas.</span></li>
+      <li><b>Recibe su enlace de Telegram</b><span>Un enlace personal abre su conversación con Shirley. Le escribe, le envía una foto o un documento, como a una persona.</span></li>
+      <li><b>Para autónomos: la puesta en marcha</b><span>Estudiamos su actividad, ajustamos sus Masters a su oficio y probamos a Shirley con sus solicitudes reales antes de abrírsela.</span></li>
+      <li><b>Cada mes, le acompaña</b><span>60 intercambios incluidos. Guarda la memoria de su expediente de un mes a otro.</span></li>
+    </ol>
+    <div class="deux" style="margin-top:28px">
+      <div class="carte"><h3>Sus archivos son suyos, siempre</h3><p class="doux">Están en su Drive, en su cuenta. Si lo deja, los conserva: nada que recuperar, nada que exportar.</p></div>
+      <div class="carte"><h3>Si un pago no se realiza</h3><p class="doux">Como en las suscripciones a asistentes de IA: el acceso a Shirley se suspende hasta el pago. Sus archivos no se mueven, ya están en su cuenta. En cuanto se regulariza, retoma donde lo dejó.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
   <div class="in">
     <h2>La IA ejecuta, usted decide.</h2>
     <p class="doux">Como en una obra: el oficial hace, el jefe de obra controla. Las salvaguardas están en el código, no en la buena voluntad de la máquina.</p>
@@ -196,7 +253,7 @@
 <footer class="band">
   <div class="in">
     <div><a class="logo" href="#haut"><svg><use href="#marque"/></svg>Shirley</a><p style="margin-top:10px">Un servicio de CEC, empresario individual, SIRET 809 816 168 00029, Vence (Francia).</p></div>
-    <div><p><a href="../mentions-legales.html" hreflang="fr">Aviso legal y datos personales (en francés)</a></p></div>
+    <div><p><a href="../conditions.html" hreflang="fr">Condiciones de suscripción (en francés)</a></p><p><a href="../conditions.html#resilier" hreflang="fr">Cancelar mi suscripción</a></p><p><a href="../mentions-legales.html" hreflang="fr">Aviso legal y datos personales (en francés)</a></p></div>
   </div>
 </footer>
 
@@ -222,12 +279,34 @@
   ];
   document.getElementById('capacites').innerHTML=capacites.map(([t,s])=>`<div class="carte"><h3>${t}</h3><p class="doux">${s}</p></div>`).join('');
 
-  const formules=[
-    {nom:"Tentáculo",prix:59,txt:"Shirley sola, con la memoria de su expediente.",oui:["60 intercambios al mes","Búsquedas, cartas, documentos","Sus expedientes archivados y localizables","Por Telegram"],non:["Ningún Master"]},
-    {nom:"Tentáculo +",prix:139,txt:"Shirley y un Master a elegir.",oui:["60 intercambios al mes","Todo lo que hace el Tentáculo","Un Master: Sybile o Ricardo"],non:[],mise:1},
-    {nom:"Tentáculo ++",prix:179,txt:"Shirley y sus dos Masters.",oui:["60 intercambios al mes","Todo lo que hace el Tentáculo","Sybile y Ricardo"],non:[]}
-  ];
-  document.getElementById('formules').innerHTML=formules.map(f=>`<div class="formule${f.mise?' mise':''}"><h3>${f.nom}</h3><span class="doux">${f.txt}</span><div class="prix">${f.prix} €<small> al mes</small></div><ul>${f.oui.map(x=>`<li>${x}</li>`).join('')}${f.non.map(x=>`<li class="non">${x}</li>`).join('')}</ul><a class="btn ${f.mise?'perso':'ligne'}" href="#contact">Elegir ${f.nom}</a></div>`).join('');
+  /* Le calcul du prix : Shirley comprise, et les Masters cochés. Prix provisoires, à valider. */
+  const TARIF={0:59,1:139,2:179,3:219}, NOMS={0:"Tentáculo",1:"Tentáculo +",2:"Tentáculo ++",3:"Tentáculo +++"}, MISE=290;
+  const DETAIL={0:"Shirley sola, con la memoria de su expediente.",1:"Shirley y {m}.",2:"Shirley, {m}.",3:"Shirley y sus tres Masters: {m}."};
+  /* Liens de paiement Stripe, un par formule ; vides tant que les prix ne sont pas validés */
+  const STRIPE={};
+  const et=l=>l.length<2?l.join(''):l.slice(0,-1).join(', ')+' y '+l[l.length-1];
+  function calculer(){
+    const ms=[...document.querySelectorAll('#calcul input[name=master]:checked')].map(i=>i.value);
+    const n=ms.length, mise=document.getElementById('mise-en-route').checked;
+    document.getElementById('calcul-nom').textContent=NOMS[n];
+    document.getElementById('calcul-prix').textContent=TARIF[n];
+    document.getElementById('calcul-detail').textContent=DETAIL[n].replace('{m}',et(ms));
+    document.getElementById('calcul-premier').textContent=mise?'Primer pago: '+(TARIF[n]+MISE)+' €, de los cuales '+MISE+' € de puesta en marcha, una sola vez.':'';
+    document.querySelectorAll('.compare [data-f]').forEach(th=>th.classList.toggle('choisie',+th.dataset.f===n));
+    document.getElementById('calcul-accord-texte').textContent='Pido que Shirley empiece enseguida, antes de que terminen los 14 días. Si desisto, pagaré la parte ya prestada'+(mise?', y reconozco que pierdo mi derecho de desistimiento una vez completada la puesta en marcha.':'.');
+    const pret=document.getElementById('calcul-accord').checked&&document.getElementById('calcul-cgv').checked;
+    const lien=STRIPE[n+(mise?'m':'')], btn=document.getElementById('calcul-btn');
+    btn.setAttribute('aria-disabled',String(!pret)); btn.classList.toggle('inactif',!pret);
+    btn.href=lien?lien+'?client_reference_id='+encodeURIComponent(ms.join('-')||'shirley'):'#contact';
+    btn.dataset.choix=NOMS[n]+(ms.length?' ('+ms.join(', ')+')':'')+(mise?' + puesta en marcha':'');
+  }
+  document.querySelectorAll('#calcul input').forEach(i=>i.addEventListener('change',calculer)); calculer();
+  document.getElementById('calcul-btn').addEventListener('click',e=>{
+    if(e.currentTarget.getAttribute('aria-disabled')==='true'){e.preventDefault();document.getElementById('calcul-accord').focus();return;}
+    if(e.currentTarget.getAttribute('href')!=='#contact') return;
+    document.getElementById('profil').selectedIndex=document.getElementById('mise-en-route').checked?1:2;
+    const m=document.getElementById('message'); if(!m.value) m.value='Deseo suscribirme: '+e.currentTarget.dataset.choix+'.';
+  });
 
   /* Le poulpe, dans le style de la planche du 17/12 : un cerveau orange, des tentacules vers chaque personne */
   const C={x:170,y:190,r:78};

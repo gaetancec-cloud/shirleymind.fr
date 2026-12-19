@@ -9,7 +9,7 @@
 <meta name="description" content="Shirley takes over the office work of construction businesses: quotes, invoices, emails, grant files. Or rent your own tentacle, just for you.">
 
 
-<link rel="stylesheet" href="../style.css?v=4">
+<link rel="stylesheet" href="../style.css?v=6">
 <link rel="alternate" hreflang="fr" href="https://shirleymind.com/">
 <link rel="alternate" hreflang="en" href="https://shirleymind.com/en/">
 <link rel="alternate" hreflang="es" href="https://shirleymind.com/es/">
@@ -44,7 +44,7 @@
       <p class="lead">Shirley takes over the office: quotes, invoices, emails, grant files. She was born inside a construction business, on real job sites. And for an individual, she is an assistant who knows you and keeps track of things, just for you.</p>
       <div class="portes">
         <a class="porte pro" href="#entreprises"><small>Construction businesses</small><b>Set up Shirley in my business</b><span>Your own Shirley, tuned to your trade and your prices.</span></a>
-        <a class="porte perso" href="#particuliers"><small>Individuals and sole traders</small><b>Rent my tentacle</b><span>A Shirley just for you, from €59 to €179 a month.</span></a>
+        <a class="porte perso" href="#particuliers"><small>Individuals and sole traders</small><b>Rent my tentacle</b><span>A Shirley just for you, from €59 to €219 a month.</span></a>
       </div>
     </div>
     <div class="portrait"><canvas class="courant" aria-hidden="true"></canvas><img src="../img/shirley-portrait.jpg" alt="Portrait of Shirley: a face made of a network of glowing blue and orange points, against a night background"></div>
@@ -141,20 +141,77 @@
       <div class="grille" id="capacites" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))"></div>
     </div>
 
-    <h2 id="tarifs" style="margin-top:64px">Three plans</h2>
+    <h2 id="tarifs" style="margin-top:64px">Compare, tick, see your price</h2>
     <div class="provisoire"><b>Provisional prices.</b> Proposal of 9 December, based on measured costs, to be confirmed.</div>
-    <div class="formules" id="formules"></div>
-    <p class="doux" style="margin-top:18px"><b class="bl">Onboarding for sole traders: €290, one time.</b> Research into your activity, Masters tuned to your trade, a trial on your real requests before launch. Net prices, VAT not applicable (French tax code, art. 293 B).</p>
+    <div class="compare-cadre">
+      <table class="compare">
+        <caption class="sr">Comparison of the plans</caption>
+        <thead><tr><th scope="col"><span class="sr">What is included</span></th><th scope="col" data-f="0">Tentacle<small>€59 a month</small></th><th scope="col" data-f="1">Tentacle +<small>€139 a month</small></th><th scope="col" data-f="2">Tentacle ++<small>€179 a month</small></th><th scope="col" data-f="3">Tentacle +++<small>€219 a month</small></th></tr></thead>
+        <tbody>
+          <tr><th scope="row">A Shirley who remembers you</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+          <tr><th scope="row">Checked research, letters, PDF documents</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+          <tr><th scope="row">Reads your paperwork: photos, invoices, contracts</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+          <tr><th scope="row">Your files stored in your own Google Drive</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+          <tr><th scope="row">On Telegram, like messaging a person</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+          <tr><th scope="row">Exchanges included each month</th><td>60</td><td>60</td><td>60</td><td>60</td></tr>
+          <tr><th scope="row">Masters</th><td class="non">none</td><td>1 of your choice</td><td>2 of your choice</td><td>all 3</td></tr>
+          <tr><th scope="row">No commitment, cancel any month</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="calcul" id="calcul">
+      <div class="calcul-choix">
+        <h3>Build your Shirley</h3>
+        <p class="doux">Shirley is included. Tick the Masters you need.</p>
+        <label class="case"><input type="checkbox" name="master" value="Ricardo"><span><b>Ricardo, construction</b>Techniques, sizing, prices, quotes.</span></label>
+        <label class="case"><input type="checkbox" name="master" value="Sybile"><span><b>Sybile, the law</b>Contracts, warranties, insurance, disputes, formalities.</span></label>
+        <label class="case"><input type="checkbox" name="master" value="Ilona"><span><b>Ilona, communication</b>Posts, visuals, publishing calendar, social networks.</span></label>
+        <label class="case autre"><input type="checkbox" id="mise-en-route"><span><b>I am a sole trader: onboarding for my trade</b>€290, one time. Research into your activity, Masters tuned to your trade, a trial on your real requests.</span></label>
+      </div>
+      <div class="calcul-total">
+        <small>Your plan</small>
+        <b id="calcul-nom" aria-live="polite">Tentacle</b>
+        <div class="prix">€<span id="calcul-prix">59</span><small> a month</small></div>
+        <p class="doux" id="calcul-detail">Shirley on her own, with the memory of your file.</p>
+        <p class="doux" id="calcul-premier"></p>
+        <p class="doux paiement">Payment by bank card, on Stripe's secure page.</p>
+        <label class="case accord"><input type="checkbox" id="calcul-accord"><span id="calcul-accord-texte">I ask Shirley to start straight away, before the 14 days are over. If I withdraw, I will pay for the part already provided.</span></label>
+        <label class="case accord"><input type="checkbox" id="calcul-cgv"><span>I have read the <a href="../conditions.html" target="_blank" hreflang="fr">subscription terms</a> (in French).</span></label>
+        <a class="btn perso" id="calcul-btn" href="#contact" aria-disabled="true">Subscribe, with obligation to pay</a>
+        <p class="note" id="calcul-note">Online payment opens at launch. Until then, the button prepares your request.</p>
+      </div>
+    </div>
+    <p class="doux" style="margin-top:18px">Net prices, VAT not applicable (French tax code, art. 293 B). No extra charge: beyond 60 exchanges, Shirley lets you know and picks up again the following month.</p>
 
     <h3 style="margin-top:48px">The Masters</h3>
     <div class="masters">
       <div class="master"><img src="../img/sybile.jpg" alt="Portrait of Sybile, the law Master"><div><h3>Sybile</h3><p>The law: contracts, warranties, insurance, disputes, formalities. She answers when you ask, without drowning you in legal articles.</p></div></div>
       <div class="master"><img src="../img/ricardo.jpg" alt="Portrait of Ricardo, the construction Master"><div><h3>Ricardo</h3><p>Construction: techniques, sizing, prices, quotes. Field experience, one message away.</p></div></div>
+      <div class="master sans-photo"><span class="monogramme" aria-hidden="true">I</span><div><h3>Ilona</h3><p>Communication: posts, visuals, publishing calendar. Your business shown in a human voice, not machine-speak.</p></div></div>
     </div>
   </div>
 </section>
 
-<section class="band alt">
+<section class="band alt" id="branchement">
+  <div class="in">
+    <span class="sous perso">What happens</span>
+    <h2>From subscribing to your first message.</h2>
+    <ol class="branche">
+      <li><b>You choose and pay online</b><span>By card, on Stripe's secure page. The payment renews each month; you stop whenever you like.</span></li>
+      <li><b>You connect your Google Drive</b><span>You authorise Shirley on your Google account. She only sees the “Shirley” folder she creates there, not the rest of your Drive. Everything she produces for you is stored there: reports, letters, PDFs, notes.</span></li>
+      <li><b>You receive your Telegram link</b><span>A personal link opens your conversation with Shirley. You write to her, send her a photo or a document, like you would to a person.</span></li>
+      <li><b>For sole traders: onboarding</b><span>We study your activity, tune your Masters to your trade and test Shirley on your real requests before opening her to you.</span></li>
+      <li><b>Every month, she keeps up with you</b><span>60 exchanges included. She keeps the memory of your file from one month to the next.</span></li>
+    </ol>
+    <div class="deux" style="margin-top:28px">
+      <div class="carte"><h3>Your files are yours, always</h3><p class="doux">They are in your Drive, on your account. If you stop, you keep them: nothing to retrieve, nothing to export.</p></div>
+      <div class="carte"><h3>If a payment fails</h3><p class="doux">As with AI assistant subscriptions: access to Shirley is suspended until payment. Your files stay put, they are already yours. As soon as it is settled, she picks up where she left off.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
   <div class="in">
     <h2>The AI does the work, you decide.</h2>
     <p class="doux">Just like on a job site: the worker does the job, the site manager checks it. The safeguards are written into the code, not left to the machine's goodwill.</p>
@@ -196,7 +253,7 @@
 <footer class="band">
   <div class="in">
     <div><a class="logo" href="#haut"><svg><use href="#marque"/></svg>Shirley</a><p style="margin-top:10px">A CEC service, sole proprietorship, SIRET 809 816 168 00029, Vence (France).</p></div>
-    <div><p><a href="../mentions-legales.html" hreflang="fr">Legal notice and personal data (in French)</a></p></div>
+    <div><p><a href="../conditions.html" hreflang="fr">Subscription terms (in French)</a></p><p><a href="../conditions.html#resilier" hreflang="fr">Cancel my subscription</a></p><p><a href="../mentions-legales.html" hreflang="fr">Legal notice and personal data (in French)</a></p></div>
   </div>
 </footer>
 
@@ -222,12 +279,34 @@
   ];
   document.getElementById('capacites').innerHTML=capacites.map(([t,s])=>`<div class="carte"><h3>${t}</h3><p class="doux">${s}</p></div>`).join('');
 
-  const formules=[
-    {nom:"Tentacle",prix:59,txt:"Shirley on her own, with the memory of your file.",oui:["60 exchanges a month","Research, letters, documents","Your files stored and easy to find","On Telegram"],non:["No Master"]},
-    {nom:"Tentacle +",prix:139,txt:"Shirley and one Master of your choice.",oui:["60 exchanges a month","Everything the Tentacle does","One Master: Sybile or Ricardo"],non:[],mise:1},
-    {nom:"Tentacle ++",prix:179,txt:"Shirley and both her Masters.",oui:["60 exchanges a month","Everything the Tentacle does","Sybile and Ricardo"],non:[]}
-  ];
-  document.getElementById('formules').innerHTML=formules.map(f=>`<div class="formule${f.mise?' mise':''}"><h3>${f.nom}</h3><span class="doux">${f.txt}</span><div class="prix">€${f.prix}<small> a month</small></div><ul>${f.oui.map(x=>`<li>${x}</li>`).join('')}${f.non.map(x=>`<li class="non">${x}</li>`).join('')}</ul><a class="btn ${f.mise?'perso':'ligne'}" href="#contact">Choose ${f.nom}</a></div>`).join('');
+  /* Le calcul du prix : Shirley comprise, et les Masters cochés. Prix provisoires, à valider. */
+  const TARIF={0:59,1:139,2:179,3:219}, NOMS={0:"Tentacle",1:"Tentacle +",2:"Tentacle ++",3:"Tentacle +++"}, MISE=290;
+  const DETAIL={0:"Shirley on her own, with the memory of your file.",1:"Shirley and {m}.",2:"Shirley, {m}.",3:"Shirley and her three Masters: {m}."};
+  /* Liens de paiement Stripe, un par formule ; vides tant que les prix ne sont pas validés */
+  const STRIPE={};
+  const et=l=>l.length<2?l.join(''):l.slice(0,-1).join(', ')+' and '+l[l.length-1];
+  function calculer(){
+    const ms=[...document.querySelectorAll('#calcul input[name=master]:checked')].map(i=>i.value);
+    const n=ms.length, mise=document.getElementById('mise-en-route').checked;
+    document.getElementById('calcul-nom').textContent=NOMS[n];
+    document.getElementById('calcul-prix').textContent=TARIF[n];
+    document.getElementById('calcul-detail').textContent=DETAIL[n].replace('{m}',et(ms));
+    document.getElementById('calcul-premier').textContent=mise?'First payment: €'+(TARIF[n]+MISE)+', including €'+MISE+' for onboarding, one time.':'';
+    document.querySelectorAll('.compare [data-f]').forEach(th=>th.classList.toggle('choisie',+th.dataset.f===n));
+    document.getElementById('calcul-accord-texte').textContent='I ask Shirley to start straight away, before the 14 days are over. If I withdraw, I will pay for the part already provided'+(mise?', and I acknowledge that I lose my right of withdrawal once the onboarding is fully completed.':'.');
+    const pret=document.getElementById('calcul-accord').checked&&document.getElementById('calcul-cgv').checked;
+    const lien=STRIPE[n+(mise?'m':'')], btn=document.getElementById('calcul-btn');
+    btn.setAttribute('aria-disabled',String(!pret)); btn.classList.toggle('inactif',!pret);
+    btn.href=lien?lien+'?client_reference_id='+encodeURIComponent(ms.join('-')||'shirley'):'#contact';
+    btn.dataset.choix=NOMS[n]+(ms.length?' ('+ms.join(', ')+')':'')+(mise?' + onboarding':'');
+  }
+  document.querySelectorAll('#calcul input').forEach(i=>i.addEventListener('change',calculer)); calculer();
+  document.getElementById('calcul-btn').addEventListener('click',e=>{
+    if(e.currentTarget.getAttribute('aria-disabled')==='true'){e.preventDefault();document.getElementById('calcul-accord').focus();return;}
+    if(e.currentTarget.getAttribute('href')!=='#contact') return;
+    document.getElementById('profil').selectedIndex=document.getElementById('mise-en-route').checked?1:2;
+    const m=document.getElementById('message'); if(!m.value) m.value='I would like to subscribe: '+e.currentTarget.dataset.choix+'.';
+  });
 
   /* Le poulpe, dans le style de la planche du 17/12 : un cerveau orange, des tentacules vers chaque personne */
   const C={x:170,y:190,r:78};
