@@ -62,7 +62,7 @@ T = [
  ('alt="Deux compagnons dans une rénovation en cours : cloisons, isolation et réseaux"',
   'alt="Two tradesmen in a renovation under way: partitions, insulation and services"',
   'alt="Dos operarios en una reforma en curso: tabiques, aislamiento y redes"'),
- ("<figcaption>Chantier CEC : cloisons, isolation, réseaux</figcaption>", "<figcaption>CEC job site: partitions, insulation, services</figcaption>", "<figcaption>Obra de CEC: tabiques, aislamiento, redes</figcaption>"),
+ ("<figcaption>Cloisons, isolation, réseaux</figcaption>", "<figcaption>Partitions, insulation, services</figcaption>", "<figcaption>Tabiques, aislamiento, redes</figcaption>"),
  ("<h3>Une journée de chantier, avec Shirley</h3>", "<h3>A day on site, with Shirley</h3>", "<h3>Una jornada de obra, con Shirley</h3>"),
  ("<time>07 h 05</time><b>Trois photos d'une fissure, prises en arrivant sur le chantier</b><span>Le diagnostic du désordre : les causes possibles, ce qu'il faut vérifier sur place, le degré d'urgence.</span>",
   "<time>7:05 am</time><b>Three photos of a crack, taken on arrival at the job site</b><span>The diagnosis of the defect: the likely causes, what to check on site, how urgent it is.</span>",
