@@ -123,17 +123,6 @@ T = [
  (">Parler de mon entreprise</a>", ">Talk about my business</a>", ">Hablar de mi empresa</a>"),
  (">Sur devis.</span>", ">Quote on request.</span>", ">Presupuesto a medida.</span>"),
  # --- preuves
- ("<h2>Née sur les chantiers d'une vraie entreprise du bâtiment.</h2>",
-  "<h2>Born on the job sites of a real building company.</h2>",
-  "<h2>Nacida en las obras de una verdadera empresa de construcción.</h2>"),
- ("Shirley tient le bureau de l'entreprise de son concepteur, entrepreneur du bâtiment depuis 1990.",
-  "Shirley runs the office of her designer's own company; he has been a building contractor since 1990.",
-  "Shirley lleva la oficina de la empresa de su creador, contratista de obras desde 1990."),
- ("<span>tâches menées jusqu'à leur clôture, preuve à l'appui</span>", "<span>tasks carried through to completion, with proof</span>", "<span>tareas llevadas hasta su cierre, con pruebas</span>"),
- ("<span>estimations de chantier, de 4 400 à 56 600 € HT</span>", "<span>job estimates, from €4,400 to €56,600 excl. VAT</span>", "<span>estimaciones de obra, de 4 400 a 56 600 € sin IVA</span>"),
- ("<span>pièces produites : rapports, actes, tableaux, plans</span>", "<span>documents produced: reports, deeds, spreadsheets, plans</span>", "<span>documentos producidos: informes, actas, tablas, planos</span>"),
- ("<span>fiches de contacts tenues et sourcées</span>", "<span>contact records kept up to date, with sources</span>", "<span>fichas de contactos mantenidas y con fuentes</span>"),
- ("Chiffres tirés de ses registres au 12 novembre 2026.", "Figures from her records as of 12 November 2026.", "Cifras sacadas de sus registros a 12 de noviembre de 2026."),
  # --- comment elle marche
  ('<span class="sous perso">Comment elle marche</span>', '<span class="sous perso">How it works</span>', '<span class="sous perso">Cómo funciona</span>'),
  ("<h2>Un cerveau central, une tentacule par personne.</h2>", "<h2>One central brain, one tentacle per person.</h2>", "<h2>Un cerebro central, un tentáculo por persona.</h2>"),
