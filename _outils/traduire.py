@@ -295,6 +295,7 @@ T = [
  ("Avec Ricardo, son Master du bâtiment, Shirley vous aide à trancher sur le chantier et à convaincre au bureau.",
   "With Ricardo, her construction Master, Shirley helps you decide on site and convince at the office.",
   "Con Ricardo, su Master de la construcción, Shirley le ayuda a decidir en la obra y a convencer en la oficina."),
+ ("<h2>Ce que les clients en disent.</h2>", "<h2>What customers say.</h2>", "<h2>Lo que dicen los clientes.</h2>"),
 ]
 
 LANGUES = {

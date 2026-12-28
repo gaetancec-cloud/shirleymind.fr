@@ -8,7 +8,7 @@
 <meta name="description" content="Shirley prend le bureau des entreprises du bâtiment : devis, factures, mails, dossiers d'aides. Ou louez votre tentacule, rien que pour vous.">
 
 
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 <link rel="alternate" hreflang="fr" href="https://shirleymind.com/">
 <link rel="alternate" hreflang="en" href="https://shirleymind.com/en/">
 <link rel="alternate" hreflang="es" href="https://shirleymind.com/es/">
@@ -213,6 +213,13 @@
       <div><b>Pas de secrets en mémoire</b><span>Aucun mot de passe, IBAN ou numéro de carte gardé.</span></div>
       <div><b>Toujours un plan B</b><span>Si son moteur principal tombe, un second prend le relais.</span></div>
     </div>
+  </div>
+</section>
+
+<section class="band" id="avis-accueil" hidden>
+  <div class="in">
+    <h2>Ce que les clients en disent.</h2>
+    <div class="av-liste"></div>
   </div>
 </section>
 
@@ -425,5 +432,7 @@
   img.complete&&img.naturalWidth?go():img.addEventListener('load',go,{once:true});
 })();
 </script>
+<script src="/visites.js" data-service="https://audience.lechuza-art.workers.dev" defer></script>
+<script src="/avis.js" data-service="https://audience.lechuza-art.workers.dev" data-site="shirleymind" data-mail="contact@shirleymind.com" data-bouton="btn" defer></script>
 </body>
 </html>
