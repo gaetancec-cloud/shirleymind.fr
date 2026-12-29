@@ -1,5 +1,5 @@
 // Icone d'onglet, image de partage et page d'erreur (29/12/2026, son « Oui, corrige »).
-// Apres toute retouche du poulpe, du titre ou du portrait :  python _outils/traduire.py   puis   node _outils/partage.mjs
+// A relancer EN DERNIER, apres _outils/avis.py ou _outils/traduire.py (ils refabriquent les pages sans ces balises) :  node _outils/partage.mjs
 // Pose dans chaque page publique l'icone, et le titre, la description et l'image qu'on voit quand le lien est partage.
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto'; import { createRequire } from 'node:module'; import { fileURLToPath, pathToFileURL } from 'node:url';
 const ICI = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
