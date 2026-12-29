@@ -16,9 +16,6 @@ T = [
  ('content="Shirley tient le bureau des entreprises du bâtiment et suit les particuliers : devis, factures, mails, dossiers. Née sur de vrais chantiers, à Vence."',
   'content="Shirley runs the office for construction businesses and looks after individuals: quotes, invoices, emails, paperwork. Born on real job sites in Vence, France."',
   'content="Shirley lleva la oficina de las empresas de construcción y acompaña a los particulares: presupuestos, facturas, correos, expedientes. Nacida en obras reales, en Vence (Francia)."'),
- ('content="Shirley prend le bureau des entreprises du bâtiment : devis, factures, mails, dossiers d\'aides. Ou louez votre tentacule, rien que pour vous."',
-  'content="Shirley takes over the office work of construction businesses: quotes, invoices, emails, grant files. Or rent your own tentacle, just for you."',
-  'content="Shirley se encarga de la oficina de las empresas de construcción: presupuestos, facturas, correos, expedientes de ayudas. O alquile su propio tentáculo, solo para usted."'),
  ('href="style.css?', 'href="../style.css?', 'href="../style.css?'),
  # --- bandeau, en-tête
  ('aria-label="Shirley, accueil"', 'aria-label="Shirley, home"', 'aria-label="Shirley, inicio"'),
